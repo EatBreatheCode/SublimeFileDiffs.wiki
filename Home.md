@@ -44,10 +44,10 @@ You can now view (and edit) any file you choose. Please be aware, however, that 
 
 1. Add your key bindings:
     * Open `Sublime Text 2 → Preferences → Key Bindings - User` and add `{ "keys": ["ctrl+shift+d"], "command": "file_diff_menu" }`.
-    * [Here's an example](https://github.com/colinta/SublimeFileDiffs/blob/master/Example.sublime-keymap).
+    * [Here's an example](https://github.com/EatBreatheCode/sublime_file_diffs/blob/master/Example.sublime-keymap).
 1. Add a command:
     * Open `Sublime Text 2 → Preferences → Package Settings → FileDiffs → Settings - User` and add `"cmd": ["ksdiff", "$file1", "$file2"]`.
-    * [Here's an example](https://github.com/colinta/SublimeFileDiffs/blob/master/FileDiffs.sublime-settings) (just uncomment the `ksdiff` line).
+    * [Here's an example](https://github.com/EatBreatheCode/sublime_file_diffs/blob/master/FileDiffs.sublime-settings) (just uncomment the `ksdiff` line).
 1. Create a symlink:
     * Open `Terminal` and run `sudo ln -s /Applications/Kaleidoscope.app/Contents/MacOS/ksdiff /usr/bin`; this will create a symbolic link to the `ksdiff` command line tool.
 1. Compare files:
